@@ -68,9 +68,7 @@ To blend **creativity and code** — transforming static pages into cinematic, s
 If you’re passionate about **creative web design**, **animation**, or **GSAP**, I’d love to hear your thoughts and suggestions! 🙌  
 
 📧 **Connect with me:**  
-- 🌐 [LinkedIn — Sahil Rathore](https://www.linkedin.com/in/sahilrathore7/)  
+- 🌐  https://github.com/MR-PRAMODMEENA
 - 💻 [Live Demo](https://srvintage.netlify.app/)
 
----
-
-**Made with 💻, 🎨, and 🎥 by [Sahil Rathore](https://www.linkedin.com/in/sahilrathore7/)**  
+---  
